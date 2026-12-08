@@ -1,0 +1,6 @@
+{
+  "name": "Venda Direta Grupo Vênus",
+  "description": "Canais oficiais de atendimento via WhatsApp e localização dos Espaços do Revendedor Grupo Vênus — Rio Verde, Quirinópolis, Itumbiara, Iporá e Jataí.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

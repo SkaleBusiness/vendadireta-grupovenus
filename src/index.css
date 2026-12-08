@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #5B122F;
+    color: #FFFFFF;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background:
+      radial-gradient(circle at 12% 8%, rgba(184, 78, 100, 0.42) 0%, transparent 45%),
+      radial-gradient(circle at 88% 18%, rgba(120, 64, 101, 0.55) 0%, transparent 48%),
+      radial-gradient(circle at 82% 84%, rgba(64, 121, 120, 0.24) 0%, transparent 46%),
+      linear-gradient(160deg, #9A373B 0%, #651D36 32%, #5E1535 66%, #5B122F 100%);
+    background-attachment: fixed;
+    color: #FFFFFF;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Brand signature multicolor gradient ribbon */
+.brand-ribbon {
+  background: linear-gradient(
+    90deg,
+    #04B890 0%,
+    #FE8159 33%,
+    #B01A2E 66%,
+    #B84E64 100%
+  );
+}
+
+/* Institutional multicolor gradient */
+.brand-multicolor-gradient {
+  background: linear-gradient(135deg, #B84E64 0%, #8D2735 35%, #653C5A 70%, #407978 100%);
+}
+
+/* Institutional wine gradient */
+.brand-wine-gradient {
+  background: linear-gradient(155deg, #9A373B 0%, #651D36 52%, #5B122F 100%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
